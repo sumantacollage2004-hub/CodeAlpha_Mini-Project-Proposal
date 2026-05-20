@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini Project Proposal — Low-Cost Biosensor for Disease Detection</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Cover Page -->
+  <section class="cover page" id="page-cover">
+    <div class="cover__bg">
+      <div class="cover__grid-lines"></div>
+      <div class="cover__orb orb--1"></div>
+      <div class="cover__orb orb--2"></div>
+      <div class="cover__orb orb--3"></div>
+    </div>
+
+    <div class="cover__top-bar">
+      <span class="cover__label">Mini Project Proposal</span>
+      <span class="cover__label">2025–26</span>
+    </div>
+
+    <div class="cover__center">
+      <div class="cover__tag">Biotechnology &amp; Biomedical Engineering</div>
+      <h1 class="cover__title">
+        <span class="cover__title-line">Development of a</span>
+        <span class="cover__title-line accent">Low-Cost</span>
+        <span class="cover__title-line">Biosensor for</span>
+        <span class="cover__title-line">Detecting Diseases</span>
+      </h1>
+      <p class="cover__subtitle">
+        An accessible, portable, and field-deployable diagnostic platform<br/>
+        designed for resource-limited healthcare settings
+      </p>
+    </div>
+
+    <div class="cover__meta">
+      <div class="cover__meta-block">
+        <span class="cover__meta-label">Submitted By</span>
+        <span class="cover__meta-value">[Student Name / Group]</span>
+      </div>
+      <div class="cover__meta-divider"></div>
+      <div class="cover__meta-block">
+        <span class="cover__meta-label">Department</span>
+        <span class="cover__meta-value">Biotechnology</span>
+      </div>
+      <div class="cover__meta-divider"></div>
+      <div class="cover__meta-block">
+        <span class="cover__meta-label">Institution</span>
+        <span class="cover__meta-value">[University Name]</span>
+      </div>
+      <div class="cover__meta-divider"></div>
+      <div class="cover__meta-block">
+        <span class="cover__meta-label">Guided By</span>
+        <span class="cover__meta-value">[Supervisor Name]</span>
+      </div>
+    </div>
+
+    <div class="cover__page-num">01 / 06</div>
+    <div class="scroll-hint">Scroll to explore <span class="scroll-hint__arrow">↓</span></div>
+  </section>
+
+  <!-- Page 2: Table of Contents + Introduction -->
+  <section class="page page--light" id="page-toc">
+    <div class="page__inner">
+      <div class="page__header">
+        <span class="page__chapter">Overview</span>
+        <span class="page__num">02 / 06</span>
+      </div>
+
+      <div class="toc-intro-grid">
+        <!-- TOC -->
+        <div class="toc">
+          <h2 class="section-title section-title--dark">Table of<br/>Contents</h2>
+          <ol class="toc__list">
+            <li class="toc__item"><span class="toc__num">01</span><span class="toc__label">Introduction</span><span class="toc__dots"></span><span class="toc__page">02</span></li>
+            <li class="toc__item"><span class="toc__num">02</span><span class="toc__label">Problem Statement</span><span class="toc__dots"></span><span class="toc__page">03</span></li>
+            <li class="toc__item"><span class="toc__num">03</span><span class="toc__label">Objectives</span><span class="toc__dots"></span><span class="toc__page">03</span></li>
+            <li class="toc__item"><span class="toc__num">04</span><span class="toc__label">Methodology</span><span class="toc__dots"></span><span class="toc__page">04</span></li>
+            <li class="toc__item"><span class="toc__num">05</span><span class="toc__label">Expected Outcomes</span><span class="toc__dots"></span><span class="toc__page">05</span></li>
+            <li class="toc__item"><span class="toc__num">06</span><span class="toc__label">References</span><span class="toc__dots"></span><span class="toc__page">06</span></li>
+          </ol>
+        </div>
+
+        <!-- Introduction -->
+        <div class="intro">
+          <div class="section-badge">§ 01 — Introduction</div>
+          <h2 class="section-heading">Setting the Stage</h2>
+          <p>Infectious and non-communicable diseases continue to pose enormous health burdens across the globe, disproportionately affecting low- and middle-income countries (LMICs). Early and accurate diagnosis is the cornerstone of effective disease management; however, conventional laboratory diagnostic methods — including ELISA, PCR, and culture techniques — require sophisticated equipment, trained personnel, and centralized laboratory infrastructure that remain inaccessible to the majority of the world's population.</p>
+          <p>Biosensors represent a paradigm shift in diagnostics: compact, sensitive, selective analytical devices that convert a biological recognition event into a measurable signal. From glucose monitors to lateral-flow immunoassays, biosensors have already demonstrated their transformative potential. Yet, clinical-grade biosensors remain expensive and technically demanding to manufacture at scale.</p>
+          <p>This project proposes the development of an <strong>affordable, portable biosensor platform</strong> targeting key infectious diseases — including dengue, tuberculosis, and hepatitis B — using paper-based electrochemical transduction combined with molecularly imprinted polymer (MIP) recognition elements. The goal is a device that can deliver laboratory-comparable accuracy at a fraction of the cost, operable without laboratory infrastructure.</p>
+
+          <div class="intro__stats">
+            <div class="stat-card">
+              <span class="stat-card__num">3.6B</span>
+              <span class="stat-card__label">People lack access to basic diagnostics worldwide</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card__num">$1–3</span>
+              <span class="stat-card__label">Target per-test cost for the proposed platform</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card__num">&lt;15 min</span>
+              <span class="stat-card__label">Target time-to-result for field deployment</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Page 3: Problem Statement + Objectives -->
+  <section class="page page--dark" id="page-problem">
+    <div class="page__inner">
+      <div class="page__header page__header--light">
+        <span class="page__chapter">Problem &amp; Objectives</span>
+        <span class="page__num">03 / 06</span>
+      </div>
+
+      <div class="two-col">
+        <!-- Problem Statement -->
+        <div>
+          <div class="section-badge section-badge--gold">§ 02 — Problem Statement</div>
+          <h2 class="section-heading section-heading--light">The Diagnostic Gap</h2>
+          <p class="body-text body-text--light">Despite remarkable advances in molecular biology and nanotechnology, the translation of cutting-edge diagnostic innovations into affordable, deployable tools remains severely inadequate. The following critical challenges persist:</p>
+
+          <div class="problem-list">
+            <div class="problem-item">
+              <span class="problem-item__icon">⚠</span>
+              <div>
+                <strong>Prohibitive Cost</strong>
+                <p>Standard laboratory diagnostics cost USD 20–200 per test when factoring in reagents, equipment depreciation, and skilled personnel, making them economically infeasible in LMICs.</p>
+              </div>
+            </div>
+            <div class="problem-item">
+              <span class="problem-item__icon">🏥</span>
+              <div>
+                <strong>Infrastructure Dependency</strong>
+                <p>Current gold-standard assays (PCR, ELISA) require cold-chain reagents, stable electricity, and controlled environments unavailable in rural and peri-urban settings.</p>
+              </div>
+            </div>
+            <div class="problem-item">
+              <span class="problem-item__icon">⏱</span>
+              <div>
+                <strong>Delayed Results</strong>
+                <p>Samples often require transport to centralized labs, adding 24–72 hours to diagnosis — a critical window during which disease may progress or spread.</p>
+              </div>
+            </div>
+            <div class="problem-item">
+              <span class="problem-item__icon">🧪</span>
+              <div>
+                <strong>Low Selectivity in Rapid Tests</strong>
+                <p>Commercially available rapid antigen tests often suffer from poor sensitivity (&lt;70%) and cross-reactivity with structurally similar biomarkers, producing unreliable results.</p>
+              </div>
+            </div>
+          </div>
+
+          <blockquote class="pullquote">
+            "Point-of-care diagnostics must be ASSURED: Affordable, Sensitive, Specific, User-friendly, Rapid, Equipment-free, and Deliverable to those in need."
+            <cite>— WHO ASSURED Criteria</cite>
+          </blockquote>
+        </div>
+
+        <!-- Objectives -->
+        <div>
+          <div class="section-badge section-badge--teal">§ 03 — Objectives</div>
+          <h2 class="section-heading section-heading--light">Research Goals</h2>
+          <p class="body-text body-text--light">The project pursues the following specific, measurable objectives:</p>
+
+          <div class="objectives-list">
+            <div class="obj-item">
+              <div class="obj-item__num">01</div>
+              <div class="obj-item__content">
+                <strong>Design &amp; Fabricate</strong>
+                <p>Develop a paper-based electrochemical biosensor using screen-printed carbon electrodes (SPCEs) functionalized with molecularly imprinted polymers (MIPs) for specific disease biomarker recognition.</p>
+              </div>
+            </div>
+            <div class="obj-item">
+              <div class="obj-item__num">02</div>
+              <div class="obj-item__content">
+                <strong>Optimize Detection Parameters</strong>
+                <p>Determine optimal pH, ionic strength, incubation time, and electrode surface chemistry for maximum sensitivity and selectivity toward target analytes (dengue NS1, TB LAM antigen, HBsAg).</p>
+              </div>
+            </div>
+            <div class="obj-item">
+              <div class="obj-item__num">03</div>
+              <div class="obj-item__content">
+                <strong>Validate Performance</strong>
+                <p>Benchmark the biosensor's limit of detection (LOD), dynamic range, reproducibility, and cross-reactivity against WHO-recommended performance standards using spiked serum samples.</p>
+              </div>
+            </div>
+            <div class="obj-item">
+              <div class="obj-item__num">04</div>
+              <div class="obj-item__content">
+                <strong>Miniaturize &amp; Integrate</strong>
+                <p>Interface the sensor strip with a portable potentiostat and a smartphone application for real-time signal processing, data logging, and result reporting without laboratory equipment.</p>
+              </div>
+            </div>
+            <div class="obj-item">
+              <div class="obj-item__num">05</div>
+              <div class="obj-item__content">
+                <strong>Cost-Benefit Analysis</strong>
+                <p>Perform a comprehensive cost analysis to ensure the per-test cost remains below USD 3, including material, fabrication, and operational expenses.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Page 4: Methodology -->
+  <section class="page page--light" id="page-methodology">
+    <div class="page__inner">
+      <div class="page__header">
+        <span class="page__chapter">Methodology</span>
+        <span class="page__num">04 / 06</span>
+      </div>
+
+      <div class="section-badge">§ 04 — Methodology</div>
+      <h2 class="section-heading">Research Design &amp; Workflow</h2>
+
+      <div class="methodology-flow">
+
+        <div class="method-phase">
+          <div class="method-phase__header">
+            <span class="method-phase__tag">Phase I</span>
+            <h3>Materials &amp; Bioreceptor Synthesis <span class="method-phase__duration">Months 1–2</span></h3>
+          </div>
+          <div class="method-phase__body">
+            <ul>
+              <li>Synthesis of Molecularly Imprinted Polymers (MIPs) using acrylamide and N,N'-methylenebisacrylamide as monomers, with disease-specific proteins (NS1, LAM, HBsAg) as template molecules.</li>
+              <li>Preparation of gold nanoparticle (AuNP)–functionalized graphene oxide (GO) nanocomposites as signal amplifiers.</li>
+              <li>Characterization via FTIR, SEM, XRD, and TEM to confirm nanocomposite structure and MIP cavity formation.</li>
+              <li>Procurement of cellulose-based chromatography paper (Whatman Grade 1) for electrode substrate.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="method-connector">▼</div>
+
+        <div class="method-phase">
+          <div class="method-phase__header">
+            <span class="method-phase__tag">Phase II</span>
+            <h3>Electrode Fabrication &amp; Functionalization <span class="method-phase__duration">Months 2–3</span></h3>
+          </div>
+          <div class="method-phase__body">
+            <ul>
+              <li>Screen-printing of carbon-based working, counter, and reference electrodes onto wax-patterned paper substrates using a stencil mask system.</li>
+              <li>Drop-casting of AuNP-GO nanocomposite on the working electrode surface; curing at 60°C for 30 min.</li>
+              <li>Electropolymerization of MIP layer using cyclic voltammetry (−0.2 to +0.8 V, 10 cycles, 50 mV/s) in PBS buffer.</li>
+              <li>Template removal via acetic acid washing (10%, 15 min) and electrode rinsing with deionized water.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="method-connector">▼</div>
+
+        <div class="method-phase">
+          <div class="method-phase__header">
+            <span class="method-phase__tag">Phase III</span>
+            <h3>Electrochemical Characterization <span class="method-phase__duration">Months 3–4</span></h3>
+          </div>
+          <div class="method-phase__body">
+            <ul>
+              <li>Cyclic Voltammetry (CV) and Electrochemical Impedance Spectroscopy (EIS) performed using a portable potentiostat (PalmSens4 or equivalent) in [Fe(CN)₆]³⁻/⁴⁻ redox probe solution.</li>
+              <li>Differential Pulse Voltammetry (DPV) used as the primary detection mode due to its superior signal-to-noise ratio at low analyte concentrations.</li>
+              <li>LOD calculation using 3σ/slope criterion; dynamic range established across 6 log-concentration decades.</li>
+              <li>Selectivity tested against structurally similar interferents (C-reactive protein, IgG, albumin).</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="method-connector">▼</div>
+
+        <div class="method-phase">
+          <div class="method-phase__header">
+            <span class="method-phase__tag">Phase IV</span>
+            <h3>Clinical Sample Validation &amp; Integration <span class="method-phase__duration">Months 4–6</span></h3>
+          </div>
+          <div class="method-phase__body">
+            <ul>
+              <li>Testing with spiked human serum samples (obtained from a certified biobank under institutional ethical clearance) at clinically relevant concentrations.</li>
+              <li>Parallel testing with WHO-certified reference standards and commercial ELISA kits for benchmarking sensitivity, specificity, PPV, and NPV.</li>
+              <li>Integration with a custom-designed Bluetooth-enabled miniaturized potentiostat and Android/iOS application for data visualization and result export (CSV/PDF).</li>
+              <li>Stability studies: sensor shelf-life tested under varying temperature (4°C, 25°C, 37°C) and humidity conditions over 8 weeks.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="tools-grid">
+        <div class="tool-card"><span class="tool-card__icon">🔬</span><span>SEM / TEM Imaging</span></div>
+        <div class="tool-card"><span class="tool-card__icon">📡</span><span>FTIR &amp; XRD</span></div>
+        <div class="tool-card"><span class="tool-card__icon">⚡</span><span>Cyclic Voltammetry</span></div>
+        <div class="tool-card"><span class="tool-card__icon">📱</span><span>Smartphone Integration</span></div>
+        <div class="tool-card"><span class="tool-card__icon">🧬</span><span>MIP Synthesis</span></div>
+        <div class="tool-card"><span class="tool-card__icon">🏥</span><span>Clinical Validation</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Page 5: Expected Outcomes -->
+  <section class="page page--accent" id="page-outcomes">
+    <div class="page__inner">
+      <div class="page__header page__header--light">
+        <span class="page__chapter">Expected Outcomes</span>
+        <span class="page__num">05 / 06</span>
+      </div>
+
+      <div class="section-badge section-badge--white">§ 05 — Expected Outcomes</div>
+      <h2 class="section-heading section-heading--light">Anticipated Results &amp; Impact</h2>
+
+      <div class="outcomes-grid">
+        <div class="outcome-card outcome-card--primary">
+          <div class="outcome-card__icon">🎯</div>
+          <h3>Analytical Performance</h3>
+          <ul>
+            <li>Limit of detection (LOD) below 1 pg/mL for dengue NS1 antigen, comparable to laboratory ELISA standards.</li>
+            <li>Sensitivity ≥ 92% and specificity ≥ 95% when benchmarked against PCR-confirmed clinical samples.</li>
+            <li>Dynamic linear range spanning 4–6 orders of magnitude (0.001 ng/mL – 1 µg/mL).</li>
+            <li>Reproducibility with coefficient of variation (CV) &lt; 5% across 10 replicate measurements.</li>
+          </ul>
+        </div>
+
+        <div class="outcome-card">
+          <div class="outcome-card__icon">💰</div>
+          <h3>Economic Impact</h3>
+          <ul>
+            <li>Per-test manufacturing cost below USD 1.50 using bulk paper substrates and screen-printed electrodes.</li>
+            <li>Complete test kit (strip + portable reader) projected at USD 2.50 per test at scale.</li>
+            <li>Potential for 85–90% cost reduction compared to existing commercial point-of-care diagnostics.</li>
+          </ul>
+        </div>
+
+        <div class="outcome-card">
+          <div class="outcome-card__icon">🌍</div>
+          <h3>Public Health Significance</h3>
+          <ul>
+            <li>Enable disease surveillance in rural and remote communities lacking laboratory infrastructure.</li>
+            <li>Facilitate early treatment initiation, reducing disease-associated morbidity and mortality.</li>
+            <li>Support WHO's Universal Health Coverage (UHC) goals and SDG 3 targets on health equity.</li>
+          </ul>
+        </div>
+
+        <div class="outcome-card">
+          <div class="outcome-card__icon">📚</div>
+          <h3>Academic &amp; IP Outputs</h3>
+          <ul>
+            <li>Publication of at least 2 peer-reviewed research articles in indexed journals (Q1/Q2 Biosensors category).</li>
+            <li>Filing of a provisional patent for the MIP-based paper biosensor design.</li>
+            <li>Presentation at national/international conferences (e.g., IBSA, Biosensors Congress).</li>
+          </ul>
+        </div>
+
+        <div class="outcome-card">
+          <div class="outcome-card__icon">🔭</div>
+          <h3>Future Scope</h3>
+          <ul>
+            <li>Multiplexed platform capable of simultaneously detecting 3–5 biomarkers from a single sample drop.</li>
+            <li>Extension to cancer biomarker detection (CEA, PSA, AFP) and antimicrobial resistance markers.</li>
+            <li>Integration with telemedicine platforms for remote diagnosis and epidemiological data aggregation.</li>
+          </ul>
+        </div>
+
+        <div class="outcome-card outcome-card--highlight">
+          <div class="outcome-card__icon">📊</div>
+          <h3>Project Timeline</h3>
+          <div class="timeline-mini">
+            <div class="timeline-mini__item"><span class="tm-phase">M 1–2</span><span>Material synthesis &amp; characterization</span></div>
+            <div class="timeline-mini__item"><span class="tm-phase">M 2–3</span><span>Electrode fabrication &amp; MIP deposition</span></div>
+            <div class="timeline-mini__item"><span class="tm-phase">M 3–4</span><span>Electrochemical optimization</span></div>
+            <div class="timeline-mini__item"><span class="tm-phase">M 4–5</span><span>Clinical validation &amp; benchmarking</span></div>
+            <div class="timeline-mini__item"><span class="tm-phase">M 5–6</span><span>Integration, cost analysis &amp; reporting</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Page 6: References -->
+  <section class="page page--light" id="page-references">
+    <div class="page__inner">
+      <div class="page__header">
+        <span class="page__chapter">References</span>
+        <span class="page__num">06 / 06</span>
+      </div>
+
+      <div class="section-badge">§ 06 — References</div>
+      <h2 class="section-heading">Bibliography</h2>
+
+      <ol class="references-list">
+        <li>
+          <span class="ref-num">[1]</span>
+          <span class="ref-body">Turner, A. P. F. (2013). <em>Biosensors: Sense and sensibility.</em> Chemical Society Reviews, 42(8), 3184–3196. https://doi.org/10.1039/c3cs35528d</span>
+        </li>
+        <li>
+          <span class="ref-num">[2]</span>
+          <span class="ref-body">Campuzano, S., Pedrero, M., &amp; Pingarrón, J. M. (2017). <em>Electrochemical genosensors for the detection of cancer-related miRNAs.</em> Analytica Chimica Acta, 990, 1–12. https://doi.org/10.1016/j.aca.2017.07.021</span>
+        </li>
+        <li>
+          <span class="ref-num">[3]</span>
+          <span class="ref-body">Martinez, A. W., Phillips, S. T., &amp; Whitesides, G. M. (2010). <em>Diagnostics for the developing world: Microfluidic paper-based analytical devices.</em> Analytical Chemistry, 82(1), 3–10. https://doi.org/10.1021/ac9013989</span>
+        </li>
+        <li>
+          <span class="ref-num">[4]</span>
+          <span class="ref-body">Menger, M., Yarman, A., Erdőssy, J., Yildiz, H. B., Gyurcsányi, R. E., &amp; Scheller, F. W. (2016). <em>MIPs and aptamers for recognition of proteins in biosensor development.</em> Biosensors, 6(3), 35. https://doi.org/10.3390/bios6030035</span>
+        </li>
+        <li>
+          <span class="ref-num">[5]</span>
+          <span class="ref-body">World Health Organization. (2020). <em>Diagnostic testing for SARS-CoV-2: Interim guidance.</em> WHO/2019-nCoV/laboratory/2020.6. https://www.who.int/publications/i/item/diagnostic-testing-for-sars-cov-2</span>
+        </li>
+        <li>
+          <span class="ref-num">[6]</span>
+          <span class="ref-body">Bhalla, N., Jolly, P., Formisano, N., &amp; Estrela, P. (2016). <em>Introduction to biosensors.</em> Essays in Biochemistry, 60(1), 1–8. https://doi.org/10.1042/EBC20150001</span>
+        </li>
+        <li>
+          <span class="ref-num">[7]</span>
+          <span class="ref-body">Pohanka, M. (2021). <em>Glucose electrochemical biosensors, the past and current trends as tools to construct the future.</em> International Journal of Electrochemical Science, 16(8), 210838. https://doi.org/10.20964/2021.08.78</span>
+        </li>
+        <li>
+          <span class="ref-num">[8]</span>
+          <span class="ref-body">Cai, G., Yu, Z., Tong, P., &amp; Tang, D. (2019). <em>Ti3C2 MXene-based biosensors for the sensitive electrochemical detection of disease biomarkers.</em> Nanoscale, 11, 15659–15667. https://doi.org/10.1039/C9NR04947H</span>
+        </li>
+        <li>
+          <span class="ref-num">[9]</span>
+          <span class="ref-body">Mabey, D., Peeling, R. W., Ustianowski, A., &amp; Perkins, M. D. (2004). <em>Diagnostics for the developing world.</em> Nature Reviews Microbiology, 2(3), 231–240. https://doi.org/10.1038/nrmicro841</span>
+        </li>
+        <li>
+          <span class="ref-num">[10]</span>
+          <span class="ref-body">Cho, I.-H., Kim, D. H., &amp; Park, S. (2020). <em>Electrochemical biosensors: Perspective on functional nanomaterials for on-site analysis.</em> Biomaterials Research, 24, 6. https://doi.org/10.1186/s40824-019-0181-y</span>
+        </li>
+        <li>
+          <span class="ref-num">[11]</span>
+          <span class="ref-body">Wang, J. (2006). <em>Electrochemical biosensors: Towards point-of-care cancer diagnostics.</em> Biosensors and Bioelectronics, 21(10), 1887–1892. https://doi.org/10.1016/j.bios.2005.10.027</span>
+        </li>
+        <li>
+          <span class="ref-num">[12]</span>
+          <span class="ref-body">Peeling, R. W., Mabey, D., Herring, A., &amp; Hook, E. W. (2006). <em>Rapid tests for sexually transmitted infections (STIs): The way forward.</em> Sexually Transmitted Infections, 82(Suppl 5), v1–v6. https://doi.org/10.1136/sti.2006.024265</span>
+        </li>
+      </ol>
+
+      <div class="footer-bar">
+        <div class="footer-bar__left">
+          <span>Low-Cost Biosensor for Disease Detection</span>
+          <span>Mini Project Proposal · 2025–26</span>
+        </div>
+        <div class="footer-bar__right">
+          <span>Department of Biotechnology</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating Nav -->
+  <nav class="floating-nav" id="floatingNav">
+    <button class="fnav__btn" data-target="page-cover" title="Cover">●</button>
+    <button class="fnav__btn" data-target="page-toc" title="Introduction">●</button>
+    <button class="fnav__btn" data-target="page-problem" title="Problem & Objectives">●</button>
+    <button class="fnav__btn" data-target="page-methodology" title="Methodology">●</button>
+    <button class="fnav__btn" data-target="page-outcomes" title="Outcomes">●</button>
+    <button class="fnav__btn" data-target="page-references" title="References">●</button>
+  </nav>
+
+  <script src="main.js"></script>
+</body>
+</html>
